@@ -1,0 +1,14 @@
+{
+  "name": "dooduang-cosmic-fortune",
+  "version": "1.0.0",
+  "private": true,
+  "description": "🔮 Dooduang (ดูดวง) — a mobile-friendly Thai fortune teller",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
